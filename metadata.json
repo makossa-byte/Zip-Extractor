@@ -1,0 +1,5 @@
+{
+  "name": "Zip Extractor",
+  "description": "A simple, beginner-friendly desktop application to unzip files. It features drag-and-drop functionality and a one-click unzip process, making it easy for non-technical users to extract compressed files.",
+  "requestFramePermissions": []
+}
